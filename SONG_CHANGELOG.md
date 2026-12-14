@@ -4,6 +4,49 @@ All changes to the song list will be documented here!
 
 The format is based on [Keep a Changelog] and doesn't follow versioning, just regular dates.
 
+## 2026-11-30
+
+### Added
+
+- [Heir Conditioning - Phantasm Mix] by gooeyPhantasm
+- [Oceanfalls Vol. 4] by Oceanfalls Music Team
+- [Oceanfalls Vol. 5] by Oceanfalls Music Team
+- [Oceanfables: Ethological] by Witch's Cadence
+- [Oceanfables: Ray of Light] by Ray "TheRadGuy" Mikey
+- [Fighting Further] by Vast Error Music Team
+- [Faux Dramatica] by Vast Error Music Team
+- [Magnum Opus] by Vast Error Music Team
+- [Perils Of Probability: The Technicolor Terror From Beyond The Hyperthetical!] by Vast Error Music Team
+- [Empyreal Rhapsody] by Vast Error Music Team
+- [Vast Error Vol. 5: Side 1] by Vast Error Music Team
+- [Vast Error Vol. 5: Side 2] by Vast Error Music Team
+- [Oceanfalls Vol. 6] by Oceanfalls Music Team
+- [Oceanfalls Vol. 7] by Oceanfalls Music Team
+- [Oceanfables: Midworld Merriment] by Oceanfalls Music Team
+- [Oceanfables: Foresight & Retrospect] by Oceanfalls Music Team
+- [Oceanfables: Sovereign Lunacy] by Oceanfalls Music Team
+- [Duodenary] by Cristata
+- [Snowbound Blood] by Vast Error Music Team
+- [In Medias Res] by Vast Error Music Team
+- [Vast Error Vol. 6] by Vast Error Music Team
+- [PARADISE PLANET] by Homestuck
+- [Fondly Regard Illustration] by The Homestuck Fan Musicians
+- [Checkmate] by The Homestuck Fan Musicians
+- [FriendSymphony] by The Homestuck Fan Musicians
+- [The Homestuck Strife Project Vol. 1] by Pascal van den Bos
+- [On The Thirteenth Day] by Michael Guy Bowman
+- [FREEROAM] - Volume Two by [FREEROAM]
+- [the green box set 1] by iodbc
+- [the green box set 2] by iodbc
+- [the green box set 3] by iodbc
+- [WorlD ScrolL] by iodbc
+- [GalaxY ScrolL] by iodbc
+- [Heinoustuck Vol. 1] by Heinoustuck
+- [CLUSTER: SIDE B] by Toeby Hook
+- [Modlocked] by Harlow Diggs
+- [FNF: COLORS &  MAYHEM Vol. 1] by BBpanzu
+- [Spit It Out] by BBpanzu
+
 ## 2024-09-29
 
 ### Added
